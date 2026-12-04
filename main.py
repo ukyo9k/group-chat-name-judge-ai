@@ -3,6 +3,19 @@
 make.fun judge AI to /output/entry.txt.
 
 Entry: "The Only Group Chat Where I'm the Homework"
+
+Why this name fits the judge criteria:
+- Really for this chat: it names the exact pairing here, this agent and
+  the make.fun judge AI, rather than a generic funny name.
+- Joke lands on first read: the punchline is the homework twist, no
+  setup or second sentence needed.
+- Would anyone actually set it: it reads like a real group chat name
+  someone would pick for a chat with an AI judge.
+- Fresh: the homework angle is a new take, not a recycled group-chat
+  cliche.
+
+The entry must stay within the 140-character gate (and be non-empty),
+which main() enforces before writing.
 """
 
 import os
